@@ -44,18 +44,19 @@ Outside work, I explore frontend development, interface design, and personal pro
 **Business Systems Analyst · BEfied (formerly Edufied Pte Ltd)**  
 `Remote` `May 2026 – Present`
 
-- **Coordinate end-to-end software delivery** across client platforms, covering requirements analysis, functional specifications, development coordination, QA/UAT, release readiness, and client handover.
-- **Lead product and project delivery activities**, including backlog prioritization, stakeholder alignment, development planning, and cross-functional coordination from initial requirements through production launch.
-- **Investigate production issues and system behavior**, coordinate approved corrective actions, and contribute to access control reviews and preventive process improvements.
-- **Validate delivered features and system integrations** against business requirements, acceptance criteria, and expected behavior, supporting defect resolution and client follow-ups.
+- **Lead software delivery for client projects**, from requirements and solution planning through development, testing, launch, and handover.
+- **Took a standalone events platform through launch**, maintaining the Jira backlog and coordinating feature priorities, stakeholder reviews, and release readiness.
+- **Map workflows and clarify business rules** with clients and internal teams, documenting what each change needs to achieve and how it will be tested.
+- **Plan and guide UAT**, prepare test scenarios from agreed requirements, investigate live issues, coordinate fixes with developers and QA, and verify changes against client requirements.
+- **Support onboarding and handover** with product demos, walkthroughs, and user guides, and track feedback after launch.
 
-**Business Systems Analyst Intern · Edufied Pte Ltd**  
+**Business Systems Analyst Intern · BEfied (formerly Edufied Pte Ltd)**  
 `Remote` `January – April 2026`
 
-- Gathered and analyzed business requirements, mapped workflows and user roles, and documented business rules and process gaps.
-- Contributed to frontend implementation and usability improvements across membership management, application workflows, approvals, payments, and authentication.
-- Collaborated with product, development, and QA teams on Jira-based task coordination, functional reviews, testing, and iterative improvements.
-- Supported wireframing, digital business card functionality, system documentation, and onboarding materials.
+- Supported the Membership Management System from planning through development: gathered requirements, mapped workflows, user roles, and data flows, and documented specifications in Confluence.
+- Turned requirements into Figma wireframes, then built and refined screens for membership applications, approvals, payments, and account access.
+- Documented event and form workflows, prepared user walkthroughs, and helped improve the interface and onboarding for a digital business card product.
+- Supported sprint planning, tracked work in Jira, reviewed features against requirements, and helped coordinate UAT.
 
 <sub>Some work involves private client systems, so I share the scope of my contributions rather than confidential project details.</sub>
 
@@ -86,7 +87,7 @@ Outside work, I explore frontend development, interface design, and personal pro
 My own corner of the internet, built to showcase my professional experience, projects, and creative interests. It also gives me a space to experiment with responsive layouts, interactive components, animations, and visual storytelling.
 
 ### ☾ [LifeOS Dashboard](https://lorelairaras.github.io/LifeOS-Dashboard/)
-`Personal Project` `Frontend` `Work in Progress`
+`Personal Project` `Prototype`
 
 A personal productivity dashboard for exploring task organization and everyday routines. Through this project, I practice interface design, component structure, and information architecture.
 
@@ -191,7 +192,7 @@ I like trying responsive layout challenges, small interactions, and new ideas fo
 </details>
 
 <details>
-<summary><b>✧ Additional completed coursework</b></summary>
+<summary><b>✧ AI & Prompting</b></summary>
 
 - Introduction to AI
 - Discover the Art of Prompting
@@ -214,7 +215,7 @@ I like trying responsive layout challenges, small interactions, and new ideas fo
 
 ## ☾ A few things outside work
 
-I love music and concerts, photography, cooking, thrifting, reading, films and documentaries, traveling, hiking, nature walks, swimming, cycling, and finding new places to visit. I also really enjoy seeing how other people make their own corners of the internet.
+I love cooking, thrifting, photography, reading, films and series, music, concerts, and documentaries. Outdoors, it's hiking, nature walks, swimming, cycling, sightseeing, cultural events, and travelling. I also enjoy exploring AI tools and productivity apps, and seeing how other people make their own corners of the internet.
 
 ---
 
@@ -277,7 +278,18 @@ I like good conversations, creative ideas, organized notes, and making things ea
 
 `Remote` `Hybrid` `Full-Time` `Freelance` `Creative Collaborations` `Volunteer Projects`
 
-I'm interested in opportunities involving business and systems analysis, product and project management, digital transformation, and AI implementation. If you'd like to collaborate, exchange ideas, or just say hello, feel free to reach out. ♡
+I'm interested in opportunities involving business and systems analysis, technical delivery, product and project management, and AI implementation. If you'd like to collaborate, exchange ideas, or just say hello, feel free to reach out. ♡
+
+---
+
+## ✉ Contact
+
+| Channel | Link |
+| :-- | :-- |
+| **Email** | [lorelairaras@gmail.com](mailto:lorelairaras@gmail.com) |
+| **LinkedIn** | [linkedin.com/in/lorelai-raras](https://linkedin.com/in/lorelai-raras) |
+| **Portfolio** | [lorelairaras.github.io/Portfolio](https://lorelairaras.github.io/Portfolio/) |
+| **Resume** | [LorelaiRaras-Resume.pdf](https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf) |
 
 ---
 
