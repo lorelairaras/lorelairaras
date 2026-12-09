@@ -14,13 +14,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FFFFFF&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Making+Things+Work+Better;A+Little+Bit+of+Everything;Always+Learning+Something+New" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0A0A0A&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Making+Things+Work+Better;A+Little+Bit+of+Everything;Always+Learning+Something+New" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0A0A0A&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Making+Things+Work+Better;A+Little+Bit+of+Everything;Always+Learning+Something+New" alt="Business systems analyst, product delivery, and creative projects" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FFFFFF&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Process+Improvement+%26+Innovation;Systems+Thinking+%26+Continuous+Improvement;Always+Learning+Something+New" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0A0A0A&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Process+Improvement+%26+Innovation;Systems+Thinking+%26+Continuous+Improvement;Always+Learning+Something+New" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0A0A0A&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Process+Improvement+%26+Innovation;Systems+Thinking+%26+Continuous+Improvement;Always+Learning+Something+New" alt="Business systems analyst, product delivery, and creative projects" />
   </picture>
 </p>
 
-<p align="center"><em>Business Analysis · Software Delivery · Project Management · UI/UX · Creative Development</em></p>
+<p align="center"><em>Business & Systems Analysis · Product & Project Management · Software Delivery · UI/UX</em></p>
 <p align="center"><sub>꒰ she/her ꒱ · GMT+8, Philippines · English / Filipino · Open to collaborations ♡</sub></p>
 
 <p align="center">✦ ☾ ✦</p>
@@ -33,9 +33,9 @@
 
 Hi, I'm **Lorelai**! ꒰ᐢ. .ᐢ꒱ I'm a **Business Systems Analyst at BEfied (formerly Edufied Pte Ltd)** and a **BS Information Technology graduate, Cum Laude**, from Saint Louis University (2026).
 
-A lot of my work happens between an idea and a working product. I talk with stakeholders, turn requirements into something a team can build, help coordinate development and testing, and see things through to production and client handover. I enjoy the mix of problem-solving, organization, technical details, and working with people.
+My work bridges business needs, user requirements, and technical implementation. I collaborate with stakeholders and cross-functional teams to translate requirements into actionable specifications, coordinate software delivery, validate system functionality, and support production releases and client handover. I enjoy understanding how systems work, improving processes, and turning complex problems into practical solutions.
 
-Outside work, I like making websites, trying out new layouts, and building little projects just because I find them interesting. I care about how things look, but even more about whether they make sense to the person using them.
+Outside work, I explore frontend development, interface design, and personal projects. I am interested in how technology, design, and business come together to create useful and intuitive experiences.
 
 ---
 
@@ -44,18 +44,18 @@ Outside work, I like making websites, trying out new layouts, and building littl
 **Business Systems Analyst · BEfied (formerly Edufied Pte Ltd)**  
 `Remote` `May 2026 – Present`
 
-- **Led delivery work across three client software platforms**, from requirements and functional specifications through development coordination, QA/UAT, release, and handover.
-- **Drove planning and delivery of a standalone events platform** from June through its October 2026 production launch, coordinating Jira priorities, stakeholders, testing, and release readiness.
-- **Investigated an issue affecting 131 production items**, coordinated an approved correction, and helped review access controls and longer-term prevention.
-- **Validated 23 completed client-requested items** against requirements and actual system behavior, including integration checks and client follow-ups.
+- **Coordinate end-to-end software delivery** across client platforms, covering requirements analysis, functional specifications, development coordination, QA/UAT, release readiness, and client handover.
+- **Lead product and project delivery activities**, including backlog prioritization, stakeholder alignment, development planning, and cross-functional coordination from initial requirements through production launch.
+- **Investigate production issues and system behavior**, coordinate approved corrective actions, and contribute to access control reviews and preventive process improvements.
+- **Validate delivered features and system integrations** against business requirements, acceptance criteria, and expected behavior, supporting defect resolution and client follow-ups.
 
 **Business Systems Analyst Intern · Edufied Pte Ltd**  
 `Remote` `January – April 2026`
 
-- Gathered requirements, mapped workflows and user roles, and documented business rules and process gaps.
-- Contributed frontend work and usability improvements to membership management, applications, approvals, payments, and authentication pages.
-- Worked with product, development, and QA teams on Jira tasks, reviews, testing, and improvements.
-- Helped with wireframes, digital business card features, documentation, and onboarding materials.
+- Gathered and analyzed business requirements, mapped workflows and user roles, and documented business rules and process gaps.
+- Contributed to frontend implementation and usability improvements across membership management, application workflows, approvals, payments, and authentication.
+- Collaborated with product, development, and QA teams on Jira-based task coordination, functional reviews, testing, and iterative improvements.
+- Supported wireframing, digital business card functionality, system documentation, and onboarding materials.
 
 <sub>Some work involves private client systems, so I share the scope of my contributions rather than confidential project details.</sub>
 
@@ -66,10 +66,10 @@ Outside work, I like making websites, trying out new layouts, and building littl
 | Area | What I work on |
 | :-- | :-- |
 | **Business & systems analysis** | Requirements, business rules, process maps, user stories, acceptance criteria, gap analysis |
-| **Product & project delivery** | Planning, Agile coordination, Jira backlogs, stakeholder communication, release readiness, handover |
-| **Testing & validation** | QA/UAT, test cases, defect tracking, regression checks, checking that delivered features meet requirements |
-| **Technical collaboration** | API and integration checks, data flows, frontend context, documentation |
-| **Design & usability** | Figma, wireframes, responsive layouts, accessibility, clearer user journeys |
+| **Product & project delivery** | Product planning, backlog prioritization, Agile coordination, stakeholder alignment, release readiness, handover |
+| **Testing & validation** | QA/UAT, test cases, defect tracking, regression testing, requirements validation |
+| **Technical collaboration** | API and integration validation, data flows, system behavior, technical documentation |
+| **Design & usability** | Figma, wireframing, responsive design, accessibility, user journeys |
 
 ---
 
@@ -83,12 +83,12 @@ Outside work, I like making websites, trying out new layouts, and building littl
 ### ✦ [Personal Portfolio](https://lorelairaras.github.io/Portfolio/) · [Source](https://github.com/lorelairaras/Portfolio)
 `React` `Vite` `Tailwind CSS` `Frontend`
 
-My own corner of the internet. I built it to share my work and interests, with different visual moods, animated sections, and room to keep experimenting. I want it to feel like a place someone can actually explore, not just a list of links.
+My own corner of the internet, built to showcase my professional experience, projects, and creative interests. It also gives me a space to experiment with responsive layouts, interactive components, animations, and visual storytelling.
 
 ### ☾ [LifeOS Dashboard](https://lorelairaras.github.io/LifeOS-Dashboard/)
 `Personal Project` `Frontend` `Work in Progress`
 
-A personal dashboard I'm experimenting with for organizing tasks and everyday routines. It's also a place to practice interface design, component structure, and making information easier to follow.
+A personal productivity dashboard for exploring task organization and everyday routines. Through this project, I practice interface design, component structure, and information architecture.
 
 ### ✧ Ticket Monitoring System · Academic Project (2025)
 `Project Management` `Business Analysis` `Documentation`
@@ -99,7 +99,7 @@ A ticket allocation, sales tracking, and remittance monitoring system project fo
 - Worked with stakeholders to understand existing processes and map requirements and workflows.
 - Prepared specifications, diagrams, and supporting documentation for the development team.
 
-*My role was project management, analysis, and documentation, not coding the system.*
+*My primary contributions focused on project management, business analysis, and system documentation.*
 
 ### ✦ Frontend Mentor & web experiments
 
@@ -115,11 +115,11 @@ I like trying responsive layout challenges, small interactions, and new ideas fo
 **Collaboration & design**  
 `Figma` `Miro` `Notion` `Git` `GitHub` `Bitbucket` `VS Code`
 
-**Development familiarity**  
+**Technical & development familiarity**  
 `HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `SQL` `REST APIs`
 
-**Currently practicing**  
-`Python` `Power BI` `Advanced SQL` `Three.js / WebGL` `Cloud Concepts`
+**Currently learning & developing**  
+`Python` `Power BI` `Advanced SQL` `AI Implementation` `Workflow Automation` `Cloud Concepts` `Three.js / WebGL`
 
 ---
 
@@ -205,10 +205,10 @@ I like trying responsive layout challenges, small interactions, and new ideas fo
 
 ## ✮⋆｡°✩ Things I'm learning
 
-- **Better ways to deliver software:** Getting stronger at technical business analysis, product decisions, and making complicated workflows easier to understand.
-- **Data & reporting:** Practicing SQL, dashboards, and ways to use data when making decisions.
-- **Creative frontend:** Exploring animation, responsive design, and interactive web experiences.
-- **Whatever catches my curiosity:** Sometimes it's a useful tool; sometimes it's a tiny website detail that I spend way too long adjusting. (｡•̀ᴗ-)✧
+- **Technical business & systems analysis:** Deepening my understanding of system architecture, integrations, data flows, technical requirements, and solution design.
+- **Product & project management:** Developing stronger skills in product strategy, roadmap planning, prioritization, delivery management, and measuring outcomes.
+- **Data, AI & automation:** Exploring SQL, Python, Power BI, AI-assisted workflows, and practical automation to support process improvement and data-driven decisions.
+- **Creative frontend & continuous learning:** Exploring responsive design, animation, interactive web experiences, and new technologies through personal projects. (｡•̀ᴗ-)✧
 
 ---
 
@@ -271,15 +271,13 @@ I like good conversations, creative ideas, organized notes, and making things ea
   <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="220" alt="Cat typing on a laptop" />
 </p>
 
-<p align="center"><em>probably overthinking the spacing on this page right now (˶˃ ᵕ ˂˶)</em></p>
-
 ---
 
 ## ⋆˚꩜｡ Open to
 
 `Remote` `Hybrid` `Full-Time` `Freelance` `Creative Collaborations` `Volunteer Projects`
 
-If you'd like to talk about a project, swap ideas, or just say hello, feel free to reach out. I'd be happy to hear from you! ♡
+I'm interested in opportunities involving business and systems analysis, product and project management, digital transformation, and AI implementation. If you'd like to collaborate, exchange ideas, or just say hello, feel free to reach out. ♡
 
 ---
 
