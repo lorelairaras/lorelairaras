@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lorelairaras.github.io/Portfolio/"><img src="https://img.shields.io/badge/✦_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://lorelairaras.github.io/Professional-Portfolio/"><img src="https://img.shields.io/badge/✦_PROFESSIONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Professional portfolio" /></a>
+  <a href="https://lorelairaras.github.io/Portfolio/"><img src="https://img.shields.io/badge/☾_PERSONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Personal portfolio" /></a>
   <a href="https://linkedin.com/in/lorelai-raras"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf"><img src="https://img.shields.io/badge/RESUME-0A0A0A?style=for-the-badge" alt="Resume" /></a>
   <a href="mailto:lorelairaras@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -42,21 +43,15 @@ Outside work, I explore frontend development, interface design, and personal pro
 ## ⋆˚꩜｡ What I'm doing now
 
 **Business Systems Analyst · BEfied (formerly Edufied Pte Ltd)**  
-`Remote` `May 2026 – Present`
+`Remote` `January 2026 – Present`
 
-- **Lead software delivery for client projects**, from requirements and solution planning through development, testing, launch, and handover.
-- **Took a standalone events platform through launch**, maintaining the Jira backlog and coordinating feature priorities, stakeholder reviews, and release readiness.
-- **Map workflows and clarify business rules** with clients and internal teams, documenting what each change needs to achieve and how it will be tested.
-- **Plan and guide UAT**, prepare test scenarios from agreed requirements, investigate live issues, coordinate fixes with developers and QA, and verify changes against client requirements.
-- **Support onboarding and handover** with product demos, walkthroughs, and user guides, and track feedback after launch.
+My work spans the delivery lifecycle: business and systems analysis, product planning, UI/UX, hands-on frontend development, QA and project coordination.
 
-**Business Systems Analyst Intern · BEfied (formerly Edufied Pte Ltd)**  
-`Remote` `January – April 2026`
-
-- Supported the Membership Management System from planning through development: gathered requirements, mapped workflows, user roles, and data flows, and documented specifications in Confluence.
-- Turned requirements into Figma wireframes, then built and refined screens for membership applications, approvals, payments, and account access.
-- Documented event and form workflows, prepared user walkthroughs, and helped improve the interface and onboarding for a digital business card product.
-- Supported sprint planning, tracked work in Jira, reviewed features against requirements, and helped coordinate UAT.
+- **Membership management system:** wrote its original foundation, then returned after a development transition to stabilise the MVP: routing, hardcoded logic, defects, UI/UX, and payment and accounting integration issues.
+- **Events platform:** helped establish it from its foundation into live use, then improved it from what I observed at real events.
+- **Digital business card platform:** primary contributor from planning and documentation to frontend build and launch.
+- **Campaign management system:** investigating email delivery dependencies and usability improvements (ongoing).
+- **Across products:** backlog prioritisation, QA hand-offs, build and release verification, documentation standards and coordinating interns.
 
 <sub>Some work involves private client systems, so I share the scope of my contributions rather than confidential project details.</sub>
 
@@ -77,14 +72,20 @@ Outside work, I explore frontend development, interface design, and personal pro
 ## ✧ Selected projects & little experiments
 
 <p align="center">
-  <a href="https://lorelairaras.github.io/Portfolio/"><img src="https://img.shields.io/badge/✦_VISIT_MY_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Visit my portfolio" /></a>
+  <a href="https://lorelairaras.github.io/Professional-Portfolio/"><img src="https://img.shields.io/badge/✦_PROFESSIONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Visit my professional portfolio" /></a>
+  <a href="https://lorelairaras.github.io/Portfolio/"><img src="https://img.shields.io/badge/☾_PERSONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Visit my personal portfolio" /></a>
   <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf"><img src="https://img.shields.io/badge/☾_VIEW_MY_RESUME-0A0A0A?style=for-the-badge" alt="View my resume" /></a>
 </p>
 
-### ✦ [Personal Portfolio](https://lorelairaras.github.io/Portfolio/) · [Source](https://github.com/lorelairaras/Portfolio)
+### ✦ [Professional Portfolio](https://lorelairaras.github.io/Professional-Portfolio/) · [Source](https://github.com/lorelairaras/Professional-Portfolio)
+`Vite` `TypeScript` `three.js` `Case Studies` `Work Samples`
+
+My portfolio for hiring teams: case studies of the products I work on, six work samples written to recognised standards (functional spec, BPMN process map, UAT plan, project plan, PRD, release guide), my toolbox by competency, and an interactive 3D hero. Tested, versioned and deployed with GitHub Actions.
+
+### ☾ [Personal Portfolio](https://lorelairaras.github.io/Portfolio/) · [Source](https://github.com/lorelairaras/Portfolio)
 `React` `Vite` `Tailwind CSS` `Frontend`
 
-My own corner of the internet, built to showcase my professional experience, projects, and creative interests. It also gives me a space to experiment with responsive layouts, interactive components, animations, and visual storytelling.
+My own corner of the internet: a storybook-style site with a digital garden, a guestbook with a drawing board, and a sticker playground. It's where I experiment with responsive layouts, interactive components, animations, and visual storytelling.
 
 ### ☾ [LifeOS Dashboard](https://lorelairaras.github.io/LifeOS-Dashboard/)
 `Personal Project` `Prototype`
@@ -288,12 +289,13 @@ I'm interested in opportunities involving business and systems analysis, technic
 | :-- | :-- |
 | **Email** | [lorelairaras@gmail.com](mailto:lorelairaras@gmail.com) |
 | **LinkedIn** | [linkedin.com/in/lorelai-raras](https://linkedin.com/in/lorelai-raras) |
-| **Portfolio** | [lorelairaras.github.io/Portfolio](https://lorelairaras.github.io/Portfolio/) |
+| **Professional portfolio** | [lorelairaras.github.io/Professional-Portfolio](https://lorelairaras.github.io/Professional-Portfolio/) |
+| **Personal portfolio** | [lorelairaras.github.io/Portfolio](https://lorelairaras.github.io/Portfolio/) |
 | **Resume** | [LorelaiRaras-Resume.pdf](https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf) |
 
 ---
 
 <p align="center">♡ ☾ ♡</p>
 <p align="center"><em>thanks for stopping by. see you around the internet! ꒰ᐢ. .ᐢ꒱</em></p>
-<p align="center"><sub><a href="https://lorelairaras.github.io/Portfolio/">Portfolio</a> · <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf">Resume</a> · <a href="https://linkedin.com/in/lorelai-raras">LinkedIn</a> · <a href="mailto:lorelairaras@gmail.com">Email</a></sub></p>
+<p align="center"><sub><a href="https://lorelairaras.github.io/Professional-Portfolio/">Professional portfolio</a> · <a href="https://lorelairaras.github.io/Portfolio/">Personal portfolio</a> · <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf">Resume</a> · <a href="https://linkedin.com/in/lorelai-raras">LinkedIn</a> · <a href="mailto:lorelairaras@gmail.com">Email</a></sub></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1a1a&height=80&section=footer&animation=fadeIn" width="100%" alt="Decorative wave footer" /></p>
