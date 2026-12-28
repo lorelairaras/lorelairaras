@@ -73,13 +73,13 @@ My work spans the delivery lifecycle: business and systems analysis, product pla
 | **[Professional Portfolio](https://lorelairaras.github.io/Professional-Portfolio/)** · [Source](https://github.com/lorelairaras/Professional-Portfolio) | Case studies and six work samples: functional spec, process map, UAT plan, project plan, PRD and release guide. `Vite` `TypeScript` `three.js` | Live |
 | **[Personal Portfolio](https://lorelairaras.github.io/Portfolio/)** · [Source](https://github.com/lorelairaras/Portfolio) | A storybook-style site with a digital garden, a guestbook and a sticker playground. `React` `Vite` `Tailwind CSS` | Live |
 
-<sub>I set the direction, scope and rules for these projects, and I use AI coding assistants to help build them.</sub>
+<sub>I set the direction, scope and rules for these projects. AI coding assistants help build them, and wrote most of the code for AI Operations Assistant.</sub>
 
 **Ideas I'm defining, nothing built yet:** QA Hub, AFTERCLICK, ProductOS, Managed AI Operations Platform, DesignOps and ServiceFlow. Each has a short summary in the [Product Lab](https://lorelairaras.github.io/Professional-Portfolio/projects/#lab).
 
 ### ✧ Ticket Monitoring System · Academic capstone (2025)
 
-A ticket allocation, sales tracking and remittance project for Saint Louis University's Center for Culture and the Arts. I coordinated the project and led the requirements, workflow and system documentation. Academic grade: 93%.
+A ticket allocation, sales tracking and remittance project for Saint Louis University's Center for Culture and the Arts. I worked with stakeholders to map the existing process, coordinated the project team, and led the requirements, workflow and system documentation. Academic grade: 93%.
 
 ---
 
@@ -219,7 +219,7 @@ I'm interested in opportunities involving business and systems analysis, technic
 | Channel | Link |
 | :-- | :-- |
 | **Email** | [lorelairaras@gmail.com](mailto:lorelairaras@gmail.com) |
-| **LinkedIn** | [linkedin.com/in/lorelai-raras](https://linkedin.com/in/lorelai-raras) |
+| **LinkedIn** | [linkedin.com/in/lorelai-raras](https://www.linkedin.com/in/lorelai-raras) |
 | **Professional portfolio** | [lorelairaras.github.io/Professional-Portfolio](https://lorelairaras.github.io/Professional-Portfolio/) |
 | **Personal portfolio** | [lorelairaras.github.io/Portfolio](https://lorelairaras.github.io/Portfolio/) |
 | **Resume** | [LorelaiRaras-Resume.pdf](https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf) |
