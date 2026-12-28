@@ -5,21 +5,16 @@
 <p align="center">
   <a href="https://lorelairaras.github.io/Professional-Portfolio/"><img src="https://img.shields.io/badge/✦_PROFESSIONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Professional portfolio" /></a>
   <a href="https://lorelairaras.github.io/Portfolio/"><img src="https://img.shields.io/badge/☾_PERSONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Personal portfolio" /></a>
-  <a href="https://linkedin.com/in/lorelai-raras"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/lorelai-raras"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf"><img src="https://img.shields.io/badge/RESUME-0A0A0A?style=for-the-badge" alt="Resume" /></a>
   <a href="mailto:lorelairaras@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lorelairaras&style=for-the-badge&color=0A0A0A&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=FFFFFF&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Process+Improvement+%26+Innovation;Systems+Thinking+%26+Continuous+Improvement;Always+Learning+Something+New" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0A0A0A&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Process+Improvement+%26+Innovation;Systems+Thinking+%26+Continuous+Improvement;Always+Learning+Something+New" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=0A0A0A&center=true&vCenter=true&width=680&lines=Business+Systems+Analyst;Product+%26+Project+Delivery;From+Planning+to+Production;Process+Improvement+%26+Innovation;Systems+Thinking+%26+Continuous+Improvement;Always+Learning+Something+New" alt="Business systems analyst, product delivery, and creative projects" />
-  </picture>
-</p>
+<h1 align="center">Lorelai Raras</h1>
+
+<p align="center"><strong>Business Systems Analyst · Product Development · AI Implementation</strong></p>
 
 <p align="center"><em>Business & Systems Analysis · Product & Project Management · Software Delivery · UI/UX</em></p>
 <p align="center"><sub>꒰ she/her ꒱ · GMT+8, Philippines · English / Filipino · Open to collaborations ♡</sub></p>
@@ -69,43 +64,22 @@ My work spans the delivery lifecycle: business and systems analysis, product pla
 
 ---
 
-## ✧ Selected projects & little experiments
+## ✧ Independent projects
 
-<p align="center">
-  <a href="https://lorelairaras.github.io/Professional-Portfolio/"><img src="https://img.shields.io/badge/✦_PROFESSIONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Visit my professional portfolio" /></a>
-  <a href="https://lorelairaras.github.io/Portfolio/"><img src="https://img.shields.io/badge/☾_PERSONAL_PORTFOLIO-0A0A0A?style=for-the-badge" alt="Visit my personal portfolio" /></a>
-  <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf"><img src="https://img.shields.io/badge/☾_VIEW_MY_RESUME-0A0A0A?style=for-the-badge" alt="View my resume" /></a>
-</p>
+| Project | What it is | Status |
+| :-- | :-- | :-- |
+| **[LifeOS](https://lorelairaras.github.io/LifeOS-Dashboard/)** · [Source](https://github.com/lorelairaras/LifeOS-Dashboard) | A personal workspace for notes, tasks, job search, budget and habits. It runs in the browser: no account, no server. `React` `TypeScript` `Tailwind CSS` | Live |
+| **[AI Operations Assistant](https://github.com/lorelairaras/AI-Operations-Assistant)** | Turns a ticket list into a delivery report that a person confirms claim by claim. Fictional data only; no real AI model is connected yet. `Node.js` `SQLite` | Local prototype |
+| **[Professional Portfolio](https://lorelairaras.github.io/Professional-Portfolio/)** · [Source](https://github.com/lorelairaras/Professional-Portfolio) | Case studies and six work samples: functional spec, process map, UAT plan, project plan, PRD and release guide. `Vite` `TypeScript` `three.js` | Live |
+| **[Personal Portfolio](https://lorelairaras.github.io/Portfolio/)** · [Source](https://github.com/lorelairaras/Portfolio) | A storybook-style site with a digital garden, a guestbook and a sticker playground. `React` `Vite` `Tailwind CSS` | Live |
 
-### ✦ [Professional Portfolio](https://lorelairaras.github.io/Professional-Portfolio/) · [Source](https://github.com/lorelairaras/Professional-Portfolio)
-`Vite` `TypeScript` `three.js` `Case Studies` `Work Samples`
+<sub>I set the direction, scope and rules for these projects, and I use AI coding assistants to help build them.</sub>
 
-My portfolio for hiring teams: case studies of the products I work on, six work samples written to recognised standards (functional spec, BPMN process map, UAT plan, project plan, PRD, release guide), my toolbox by competency, and an interactive 3D hero. Tested, versioned and deployed with GitHub Actions.
+**Ideas I'm defining, nothing built yet:** QA Hub, AFTERCLICK, ProductOS, Managed AI Operations Platform, DesignOps and ServiceFlow. Each has a short summary in the [Product Lab](https://lorelairaras.github.io/Professional-Portfolio/projects/#lab).
 
-### ☾ [Personal Portfolio](https://lorelairaras.github.io/Portfolio/) · [Source](https://github.com/lorelairaras/Portfolio)
-`React` `Vite` `Tailwind CSS` `Frontend`
+### ✧ Ticket Monitoring System · Academic capstone (2025)
 
-My own corner of the internet: a storybook-style site with a digital garden, a guestbook with a drawing board, and a sticker playground. It's where I experiment with responsive layouts, interactive components, animations, and visual storytelling.
-
-### ☾ [LifeOS Dashboard](https://lorelairaras.github.io/LifeOS-Dashboard/)
-`Personal Project` `Prototype`
-
-A personal productivity dashboard for exploring task organization and everyday routines. Through this project, I practice interface design, component structure, and information architecture.
-
-### ✧ Ticket Monitoring System · Academic Project (2025)
-`Project Management` `Business Analysis` `Documentation`
-
-A ticket allocation, sales tracking, and remittance monitoring system project for Saint Louis University's Center for Culture and the Arts.
-
-- Led project planning, team coordination, milestones, and documentation.
-- Worked with stakeholders to understand existing processes and map requirements and workflows.
-- Prepared specifications, diagrams, and supporting documentation for the development team.
-
-*My primary contributions focused on project management, business analysis, and system documentation.*
-
-### ✦ Frontend Mentor & web experiments
-
-I like trying responsive layout challenges, small interactions, and new ideas for the web. I'll add more here as I finish them. (˶ᵔ ᵕ ᵔ˶)
+A ticket allocation, sales tracking and remittance project for Saint Louis University's Center for Culture and the Arts. I coordinated the project and led the requirements, workflow and system documentation. Academic grade: 93%.
 
 ---
 
@@ -220,49 +194,6 @@ I love cooking, thrifting, photography, reading, films and series, music, concer
 
 ---
 
-## 𓆩✧𓆪 GitHub activity & little internet creatures
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lorelairaras&show_icons=true&theme=github_dark&bg_color=0d0d0d&title_color=ffffff&text_color=888888&icon_color=ffffff&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=lorelairaras&show_icons=true&bg_color=ffffff&title_color=0a0a0a&text_color=555555&icon_color=0a0a0a&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=lorelairaras&show_icons=true&theme=github_dark&bg_color=0d0d0d&title_color=ffffff&text_color=888888&icon_color=ffffff&hide_border=true" width="48%" alt="GitHub stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lorelairaras&theme=dark&background=0d0d0d&ring=ffffff&fire=aaaaaa&currStreakLabel=888888&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=lorelairaras&background=ffffff&ring=0a0a0a&fire=555555&currStreakLabel=555555&hide_border=true" />
-    <img src="https://streak-stats.demolab.com/?user=lorelairaras&theme=dark&background=0d0d0d&ring=ffffff&fire=aaaaaa&currStreakLabel=888888&hide_border=true" width="48%" alt="GitHub streak stats" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=lorelairaras&layout=compact&theme=github_dark&bg_color=0d0d0d&title_color=ffffff&text_color=888888&hide_border=true&langs_count=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=lorelairaras&layout=compact&bg_color=ffffff&title_color=0a0a0a&text_color=555555&hide_border=true&langs_count=8" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lorelairaras&layout=compact&theme=github_dark&bg_color=0d0d0d&title_color=ffffff&text_color=888888&hide_border=true&langs_count=8" width="45%" alt="Top languages" />
-  </picture>
-</p>
-
-### ✧ GitHub metrics
-
-<!-- Generated by .github/workflows/metrics.yml. Requires a working workflow and output file. -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/lorelairaras/lorelairaras/main/github/metrics/output/metrics.svg" width="90%" alt="GitHub activity metrics" />
-</p>
-
-### ☾ Contribution snake
-
-<!-- Generated by .github/workflows/snake.yml on the output branch. -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lorelairaras/lorelairaras/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lorelairaras/lorelairaras/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/lorelairaras/lorelairaras/output/github-snake-dark.svg" alt="Contribution snake animation" />
-  </picture>
-</p>
-
----
-
 ## ✦ Just a little more about me
 
 `ENFP / INFP` · `Always curious` · `Probably working on another side project`
@@ -297,5 +228,4 @@ I'm interested in opportunities involving business and systems analysis, technic
 
 <p align="center">♡ ☾ ♡</p>
 <p align="center"><em>thanks for stopping by. see you around the internet! ꒰ᐢ. .ᐢ꒱</em></p>
-<p align="center"><sub><a href="https://lorelairaras.github.io/Professional-Portfolio/">Professional portfolio</a> · <a href="https://lorelairaras.github.io/Portfolio/">Personal portfolio</a> · <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf">Resume</a> · <a href="https://linkedin.com/in/lorelai-raras">LinkedIn</a> · <a href="mailto:lorelairaras@gmail.com">Email</a></sub></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1a1a&height=80&section=footer&animation=fadeIn" width="100%" alt="Decorative wave footer" /></p>
+<p align="center"><sub><a href="https://lorelairaras.github.io/Professional-Portfolio/">Professional portfolio</a> · <a href="https://lorelairaras.github.io/Portfolio/">Personal portfolio</a> · <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf">Resume</a> · <a href="https://www.linkedin.com/in/lorelai-raras">LinkedIn</a> · <a href="mailto:lorelairaras@gmail.com">Email</a></sub></p>
