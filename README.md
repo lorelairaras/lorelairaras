@@ -1,6 +1,7 @@
 <!--
-Profile README v1.2.0
+Profile README v1.2.1
 Changelog
+- v1.2.1 (2026-12-31): new banner (v2.0.0).
 - v1.2.0 (2026-12-31): added Worth My Time PH and a status column.
 - v1.1.1 (2026-12-31): review fixes to system design wording, work samples note and spelling.
 - v1.1.0 (2026-12-31): new headline and introduction; only recent, live projects; system design skills; work deliverables; education section.
@@ -8,7 +9,7 @@ Changelog
 -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lorelairaras/lorelairaras/main/assets/Banner.jpg" width="100%" alt="Lorelai Mei Raras banner" />
+  <img src="https://raw.githubusercontent.com/lorelairaras/lorelairaras/main/assets/Banner_v2.0.0.jpg" width="100%" alt="Lorelai Raras, business systems analyst. From requirements to release." />
 </p>
 
 <p align="center">
