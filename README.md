@@ -1,16 +1,3 @@
-<!--
-Profile README v2.0.1
-Changelog
-- v2.0.1 (2026-12-31): review fixes: lab topics, garden and contact links, section name, image descriptions.
-- v2.0.0 (2026-12-31): new layout with section links, system card, now.txt, project screenshots, lab, internet room, garden entrance, button collection and secret folder. Learning and about-me sections merged into now.txt and the internet room; some headings simplified. Worth My Time PH marked as an early release.
-- v1.2.2 (2026-12-31): original banner restored.
-- v1.2.1 (2026-12-31): new banner (v2.0.0).
-- v1.2.0 (2026-12-31): added Worth My Time PH and a status column.
-- v1.1.1 (2026-12-31): review fixes to system design wording, work samples note and spelling.
-- v1.1.0 (2026-12-31): new headline and introduction; only recent, live projects; system design skills; work deliverables; education section.
-- v1.0.0 (2026-12-28): previous version, kept in git history.
--->
-
 <p align="center">
   <img src="assets/Banner.jpg" width="100%" alt="Lorelai Mei Raras, IT Business Analyst. Bridging business and technology." />
 </p>
