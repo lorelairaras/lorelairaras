@@ -1,3 +1,12 @@
+<!--
+Profile README v1.2.0
+Changelog
+- v1.2.0 (2026-12-31): added Worth My Time PH and a status column.
+- v1.1.1 (2026-12-31): review fixes to system design wording, work samples note and spelling.
+- v1.1.0 (2026-12-31): new headline and introduction; only recent, live projects; system design skills; work deliverables; education section.
+- v1.0.0 (2026-12-28): previous version, kept in git history.
+-->
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/lorelairaras/lorelairaras/main/assets/Banner.jpg" width="100%" alt="Lorelai Mei Raras banner" />
 </p>
@@ -14,9 +23,9 @@
 
 <h1 align="center">Lorelai Raras</h1>
 
-<p align="center"><strong>Business Systems Analyst · Product Development · AI Implementation</strong></p>
+<p align="center"><strong>Business Systems Analyst · Product & Software Delivery</strong></p>
 
-<p align="center"><em>Business & Systems Analysis · Product & Project Management · Software Delivery · UI/UX</em></p>
+<p align="center"><em>Business Analysis · System Design · UI/UX · Software Quality · AI & Automation</em></p>
 <p align="center"><sub>꒰ she/her ꒱ · GMT+8, Philippines · English / Filipino · Open to collaborations ♡</sub></p>
 
 <p align="center">✦ ☾ ✦</p>
@@ -27,11 +36,11 @@
 
 ## ✦ whoami
 
-Hi, I'm **Lorelai**! ꒰ᐢ. .ᐢ꒱ I'm a **Business Systems Analyst at BEfied (formerly Edufied Pte Ltd)** and a **BS Information Technology graduate, Cum Laude**, from Saint Louis University (2026).
+Hi, I'm **Lorelai**! ꒰ᐢ. .ᐢ꒱ I'm a **Business Systems Analyst at BEfied (formerly Edufied Pte Ltd)** and a **BS Information Technology graduate, Cum Laude**, from Saint Louis University.
 
-My work bridges business needs, user requirements, and technical implementation. I collaborate with stakeholders and cross-functional teams to translate requirements into actionable specifications, coordinate software delivery, validate system functionality, and support production releases and client handover. I enjoy understanding how systems work, improving processes, and turning complex problems into practical solutions.
+I turn business requirements into clear specifications and working software. That means documenting workflows and business rules, planning how a system should behave, building and improving interfaces, investigating defects, and supporting releases.
 
-Outside work, I explore frontend development, interface design, and personal projects. I am interested in how technology, design, and business come together to create useful and intuitive experiences.
+I'm most interested in what happens behind the interface: how data moves between systems, how people recover from errors, and how products stay consistent as they grow.
 
 ---
 
@@ -40,13 +49,13 @@ Outside work, I explore frontend development, interface design, and personal pro
 **Business Systems Analyst · BEfied (formerly Edufied Pte Ltd)**  
 `Remote` `January 2026 – Present`
 
-My work spans the delivery lifecycle: business and systems analysis, product planning, UI/UX, hands-on frontend development, QA and project coordination.
+I work across requirements, product planning, UI/UX, frontend development, QA and release coordination for a connected set of business applications.
 
-- **Membership management system:** wrote its original foundation, then returned after a development transition to stabilise the MVP: routing, hardcoded logic, defects, UI/UX, and payment and accounting integration issues.
+- **Membership management system:** wrote its original foundation, then returned after a development transition to stabilize the MVP: routing, hardcoded logic, defects, UI/UX, and payment and accounting integration issues.
 - **Events platform:** helped establish it from its foundation into live use, then improved it from what I observed at real events.
 - **Digital business card platform:** primary contributor from planning and documentation to frontend build and launch.
 - **Campaign management system:** investigating email delivery dependencies and usability improvements (ongoing).
-- **Across products:** backlog prioritisation, QA hand-offs, build and release verification, documentation standards and coordinating interns.
+- **Across products:** backlog prioritization, QA hand-offs, build and release verification, documentation standards and coordinating interns.
 
 <sub>Some work involves private client systems, so I share the scope of my contributions rather than confidential project details.</sub>
 
@@ -54,54 +63,59 @@ My work spans the delivery lifecycle: business and systems analysis, product pla
 
 ## 𓆩✧𓆪 How I work
 
-| Area | What I work on |
-| :-- | :-- |
-| **Business & systems analysis** | Requirements, business rules, process maps, user stories, acceptance criteria, gap analysis |
-| **Product & project delivery** | Product planning, backlog prioritization, Agile coordination, stakeholder alignment, release readiness, handover |
-| **Testing & validation** | QA/UAT, test cases, defect tracking, regression testing, requirements validation |
-| **Technical collaboration** | API and integration validation, data flows, system behavior, technical documentation |
-| **Design & usability** | Figma, wireframing, responsive design, accessibility, user journeys |
+| Area | What I do | What I produce |
+| :-- | :-- | :-- |
+| **Business analysis** | Gather requirements, define business rules, find gaps in current processes | Requirements documents, process maps, user stories, acceptance criteria |
+| **System design** | Plan how data, roles, screens and integrations fit together | Functional specs, data flow maps, role and permission rules |
+| **Product & delivery** | Prioritize the backlog, coordinate developers, QA and stakeholders | PRDs, project plans, release and handover guides |
+| **Quality** | Test workflows, investigate defects, verify releases | UAT plans, test cases, defect reports |
+| **UI/UX & frontend** | Design and build responsive, accessible interfaces | Wireframes, user flows, working screens |
+
+<sub>See six [work samples](https://lorelairaras.github.io/Professional-Portfolio/samples/), written for a fictional project.</sub>
 
 ---
 
 ## ✧ Independent projects
 
-| Project | What it is | Status |
-| :-- | :-- | :-- |
-| **[LifeOS](https://lorelairaras.github.io/LifeOS-Dashboard/)** · [Source](https://github.com/lorelairaras/LifeOS-Dashboard) | A personal workspace for notes, tasks, job search, budget and habits. It runs in the browser: no account, no server. `React` `TypeScript` `Tailwind CSS` | Live |
-| **[AI Operations Assistant](https://github.com/lorelairaras/AI-Operations-Assistant)** | Turns a ticket list into a delivery report that a person confirms claim by claim. Fictional data only; no real AI model is connected yet. `Node.js` `SQLite` | Local prototype |
-| **[Professional Portfolio](https://lorelairaras.github.io/Professional-Portfolio/)** · [Source](https://github.com/lorelairaras/Professional-Portfolio) | Case studies and six work samples: functional spec, process map, UAT plan, project plan, PRD and release guide. `Vite` `TypeScript` `three.js` | Live |
-| **[Personal Portfolio](https://lorelairaras.github.io/Portfolio/)** · [Source](https://github.com/lorelairaras/Portfolio) | A storybook-style site with a digital garden, a guestbook and a sticker playground. `React` `Vite` `Tailwind CSS` | Live |
+| Project | What it is | Built with | Status |
+| :-- | :-- | :-- | :-- |
+| **[Worth My Time PH](https://github.com/lorelairaras/Worth-My-Time)** | Compares two job offers in the Philippines by take-home pay, work costs and travel time. In English and Filipino, with no account. | `React` `TypeScript` `Vite` | Pre-launch |
+| **[LifeOS](https://lorelairaras.github.io/LifeOS-Dashboard/)** · [Source](https://github.com/lorelairaras/LifeOS-Dashboard) | A personal workspace for notes, tasks, job applications, budget and habits. It runs in the browser and keeps your data on your device, with no account. | `React` `TypeScript` `Tailwind CSS` | Live |
+| **[Professional Portfolio](https://lorelairaras.github.io/Professional-Portfolio/)** · [Source](https://github.com/lorelairaras/Professional-Portfolio) | Case studies and six sample documents: functional spec, process map, UAT plan, project plan, PRD and release guide. | `Vite` `TypeScript` `Three.js` | Live |
+| **[Personal Portfolio](https://lorelairaras.github.io/Portfolio/)** · [Source](https://github.com/lorelairaras/Portfolio) | A storybook-style site with a digital garden, a guestbook, a drawing board and stickers to collect. | `React` `Vite` `Tailwind CSS` | Live |
 
-<sub>I set the direction, scope and rules for these projects. AI coding assistants help build them, and wrote most of the code for AI Operations Assistant.</sub>
-
-**Ideas I'm defining, nothing built yet:** QA Hub, AFTERCLICK, ProductOS, Managed AI Operations Platform, DesignOps and ServiceFlow. Each has a short summary in the [Product Lab](https://lorelairaras.github.io/Professional-Portfolio/projects/#lab).
-
-### ✧ Ticket Monitoring System · Academic capstone (2025)
-
-A ticket allocation, sales tracking and remittance project for Saint Louis University's Center for Culture and the Arts. I worked with stakeholders to map the existing process, coordinated the project team, and led the requirements, workflow and system documentation. Academic grade: 93%.
+<sub>I set the direction, scope and requirements, and use AI coding assistants to help build, review and test.</sub>
 
 ---
 
 ## 𓆩✧𓆪 Skills & tools
 
 **Business analysis & delivery**  
-`Requirements Analysis` `SDLC` `Process Mapping` `User Stories` `Acceptance Criteria` `Agile/Scrum` `Jira` `Confluence` `QA/UAT` `Stakeholder Coordination`
+`Requirements Analysis` `SDLC` `Process Mapping` `User Stories` `Acceptance Criteria` `Agile/Scrum` `Stakeholder Coordination` `Release Readiness`
 
-**Collaboration & design**  
-`Figma` `Miro` `Notion` `Git` `GitHub` `Bitbucket` `VS Code`
+**System design**  
+`Solution Planning` `System Workflows` `Data Flow Mapping` `User Roles & Permissions` `Integration Requirements` `Functional Specifications`
 
-**Technical & development familiarity**  
-`HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `SQL` `REST APIs`
+**Quality**  
+`QA/UAT` `Regression Testing` `Defect Investigation` `API Validation`
 
-**Currently learning & developing**  
-`Python` `Power BI` `Advanced SQL` `AI Implementation` `Workflow Automation` `Cloud Concepts` `Three.js / WebGL`
+**Design & frontend**  
+`Wireframing` `Responsive Design` `Accessibility` `HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Vite`
+
+**Tools & technologies**  
+`Jira` `Confluence` `Figma` `Miro` `Notion` `Git` `GitHub` `Bitbucket` `VS Code` `SQL` `REST APIs`
+
+**Currently learning**  
+`System Architecture` `Data Modeling` `Python` `Power BI` `Advanced SQL` `AI Implementation` `Workflow Automation` `Cloud Concepts` `Three.js / WebGL`
 
 ---
 
-## ☾⋆ Certifications & coursework
+## ☾⋆ Education & coursework
 
-<sub>Google / Coursera coursework, 2026. Expand a category to see the course titles.</sub>
+**Saint Louis University** · Bachelor of Science in Information Technology  
+`Cum Laude` `2026`
+
+<sub>Google / Coursera coursework, 2026. These are individual courses. Expand a category to see the titles.</sub>
 
 <details>
 <summary><b>✧ Project Management & Agile</b></summary>
@@ -181,16 +195,16 @@ A ticket allocation, sales tracking and remittance project for Saint Louis Unive
 
 ## ✮⋆｡°✩ Things I'm learning
 
-- **Technical business & systems analysis:** Deepening my understanding of system architecture, integrations, data flows, technical requirements, and solution design.
-- **Product & project management:** Developing stronger skills in product strategy, roadmap planning, prioritization, delivery management, and measuring outcomes.
-- **Data, AI & automation:** Exploring SQL, Python, Power BI, AI-assisted workflows, and practical automation to support process improvement and data-driven decisions.
-- **Creative frontend & continuous learning:** Exploring responsive design, animation, interactive web experiences, and new technologies through personal projects. (｡•̀ᴗ-)✧
+- **System design:** larger architectures, integrations and how to weigh one design against another.
+- **Product & project management:** product strategy, roadmaps, prioritization and measuring outcomes.
+- **Data, AI & automation:** SQL, Python, Power BI and practical ways to automate repeated work.
+- **Creative frontend:** animation, 3D and interactive web experiences. (｡•̀ᴗ-)✧
 
 ---
 
 ## ☾ A few things outside work
 
-I love cooking, thrifting, photography, reading, films and series, music, concerts, and documentaries. Outdoors, it's hiking, nature walks, swimming, cycling, sightseeing, cultural events, and travelling. I also enjoy exploring AI tools and productivity apps, and seeing how other people make their own corners of the internet.
+I love cooking, thrifting, photography, reading, films and series, music, concerts, and documentaries. Outdoors, it's hiking, nature walks, swimming, cycling, sightseeing, cultural events, and traveling. I also enjoy exploring AI tools and productivity apps, and seeing how other people make their own corners of the internet.
 
 ---
 
@@ -210,7 +224,7 @@ I like good conversations, creative ideas, organized notes, and making things ea
 
 `Remote` `Hybrid` `Full-Time` `Freelance` `Creative Collaborations` `Volunteer Projects`
 
-I'm interested in opportunities involving business and systems analysis, technical delivery, product and project management, and AI implementation. If you'd like to collaborate, exchange ideas, or just say hello, feel free to reach out. ♡
+I'm interested in business and systems analysis, product and project management, software delivery, and AI implementation. If you'd like to collaborate, exchange ideas, or just say hello, feel free to reach out. ♡
 
 ---
 
