@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/artwork/banner_v1.0.0.jpg" width="100%" alt="Lorelai Raras, in silver calligraphy between glowing pink orchids" />
+  <img src="assets/banners/header_v1.0.0.jpg" width="100%" alt="Lorelai Raras, in silver calligraphy between glowing pink orchids" />
 </p>
 
 <p align="center"><strong>Business Systems Analyst · Product & Software Delivery</strong></p>
@@ -10,7 +10,7 @@
 
 <p align="center"><strong><a href="https://lorelairaras.github.io/Professional-Portfolio/">✦ Explore my professional portfolio</a></strong></p>
 
-<p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
+<p align="center"><img src="assets/banners/divider_v1.0.0.png" width="70%" alt="" /></p>
 
 ## ✦ whoami
 
@@ -28,7 +28,7 @@ I like understanding how things work, finding ways to make them better, and maki
 
 **Currently exploring:** System architecture, technical product management, product design, AI implementation and workflow automation.
 
-<p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
+<p align="center"><img src="assets/banners/divider_v1.0.0.png" width="70%" alt="" /></p>
 
 ## ⟡ experience.log
 
@@ -53,38 +53,38 @@ I like understanding how things work, finding ways to make them better, and maki
 - **Events and business cards:** documented event and form workflows, prepared user walkthroughs, and helped improve the digital business card interface and onboarding.
 - **Delivery:** supported sprint planning, tracked work in Jira and helped coordinate user acceptance testing.
 
-<p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
+<p align="center"><img src="assets/banners/divider_v1.0.0.png" width="70%" alt="" /></p>
 
 ## ⌘ my toolkit
 
-<img src="assets/artwork/icon-analysis_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Business & systems analysis**<br />
+<img src="assets/icons/analysis_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Business & systems analysis**<br />
 `Requirements Elicitation` `Requirements Analysis` `Process Mapping` `Gap Analysis` `AS‑IS / TO‑BE Workflows` `Business Rules` `User Stories` `Acceptance Criteria` `Traceability` `Root‑Cause Analysis` `Stakeholder Coordination`
 
-<img src="assets/artwork/icon-system_v1.0.0.png" width="20" align="absmiddle" alt="" /> **System design**<br />
+<img src="assets/icons/system_v1.0.0.png" width="20" align="absmiddle" alt="" /> **System design**<br />
 `Solution Planning` `System Workflows` `Data Flow Mapping` `User Roles & Permissions` `Integration Requirements` `Functional Specifications`
 
-<img src="assets/artwork/icon-product_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Product & delivery**<br />
+<img src="assets/icons/product_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Product & delivery**<br />
 `Product Planning` `PRDs` `Backlog Refinement` `Prioritization` `SDLC` `Agile/Scrum` `Project Coordination` `Release Readiness` `Client Onboarding` `Handover Guides`
 
-<img src="assets/artwork/icon-quality_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Quality**<br />
+<img src="assets/icons/quality_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Quality**<br />
 `QA/UAT` `Functional Testing` `Integration Testing` `Regression Testing` `Defect Investigation` `API Validation` `Release Verification`
 
-<img src="assets/artwork/icon-design_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Design & frontend**<br />
+<img src="assets/icons/design_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Design & frontend**<br />
 `UI/UX` `User Flows` `Wireframing` `Responsive Design` `Accessibility` `HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Tailwind CSS` `Vite`
 
-<img src="assets/artwork/icon-technical_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Technical tools & integrations**<br />
+<img src="assets/icons/technical_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Technical tools & integrations**<br />
 `Git` `REST APIs` `Python` `SQL` `MySQL` `Docker Compose` `AWS` `GCP` `Azure` `Neon` `NetSuite` `HitPay` `SendGrid` `Hostinger`
 
-<img src="assets/artwork/icon-ai_v1.0.0.png" width="20" align="absmiddle" alt="" /> **AI & automation**<br />
+<img src="assets/icons/ai_v1.0.0.png" width="20" align="absmiddle" alt="" /> **AI & automation**<br />
 `Prompting` `AI‑Assisted Documentation` `AI‑Assisted Review & QA` `Responsible AI Use`
 
-<img src="assets/artwork/icon-tools_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Tools**<br />
+<img src="assets/icons/tools_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Tools**<br />
 `Jira` `Confluence` `Figma` `Miro` `Lucidchart` `Notion` `ClickUp` `Airtable` `HubSpot` `GitHub` `Bitbucket` `VS Code` `Canva` `Microsoft Office` `Google Workspace`
 
-<img src="assets/artwork/icon-learning_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Currently learning**<br />
+<img src="assets/icons/learning_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Currently learning**<br />
 `System Architecture` `Data Modeling` `API Design` `Technical Product Design` `User Research` `Design Systems` `Product Discovery` `Roadmapping` `Product Metrics` `Technical Project Management` `Risk Tracking` `Power BI` `Advanced SQL` `AI Implementation` `Workflow Automation` `Cloud Concepts` `Three.js / WebGL`
 
-<p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
+<p align="center"><img src="assets/banners/divider_v1.0.0.png" width="70%" alt="" /></p>
 
 ## ✧ things i've built
 
@@ -105,7 +105,7 @@ I like understanding how things work, finding ways to make them better, and maki
 </tr>
 </table>
 
-<p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
+<p align="center"><img src="assets/banners/divider_v1.0.0.png" width="70%" alt="" /></p>
 
 ## ⊹ education & credentials
 
@@ -192,19 +192,19 @@ I like understanding how things work, finding ways to make them better, and maki
 
 </details>
 
-<p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
+<p align="center"><img src="assets/banners/divider_v1.0.0.png" width="70%" alt="" /></p>
 
 ## ⌁ ping me
 
 <p align="center">If you'd like to collaborate, exchange ideas, or just say hello, feel free to reach out. ♡</p>
 
 <p align="center">
-  <a href="mailto:lorelairaras@gmail.com"><img src="assets/artwork/contact-email_v1.0.0.png" width="168" alt="Email me at lorelairaras@gmail.com" /></a>
-  <a href="https://www.linkedin.com/in/lorelai-raras"><img src="assets/artwork/contact-linkedin_v1.0.0.png" width="168" alt="LinkedIn" /></a>
-  <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf"><img src="assets/artwork/contact-resume_v1.0.0.png" width="168" alt="Resume" /></a>
+  <a href="mailto:lorelairaras@gmail.com"><img src="assets/buttons/email_v1.0.0.png" width="168" alt="Email me at lorelairaras@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/lorelai-raras"><img src="assets/buttons/linkedin_v1.0.0.png" width="168" alt="LinkedIn" /></a>
+  <a href="https://github.com/lorelairaras/lorelairaras/blob/main/assets/LorelaiRaras-Resume.pdf"><img src="assets/buttons/resume_v1.0.0.png" width="168" alt="Resume" /></a>
 </p>
 
-<p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
+<p align="center"><img src="assets/banners/divider_v1.0.0.png" width="70%" alt="" /></p>
 
 ## ꕤ life in between ฅ^•ﻌ•^ฅ
 
@@ -231,5 +231,5 @@ I love cooking, thrifting, photography, reading, films and series, music, concer
 <p align="center">until the next commit. ♡</p>
 
 <p align="center">
-  <a href="https://lorelairaras.github.io/Portfolio/garden.html"><img src="assets/artwork/footer-flowers_v1.0.0.png" width="100%" alt="Pink orchids on black, linking to my garden" /></a>
+  <a href="https://lorelairaras.github.io/Portfolio/garden.html"><img src="assets/banners/footer_v1.0.0.png" width="100%" alt="Pink orchids on black, linking to my garden" /></a>
 </p>
