@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Business Systems Analyst · Product & Software Delivery</strong></p>
 
-<p align="center"><em>Business Analysis · System Design · UI/UX · Software Quality · AI & Automation</em></p>
+<p align="center">systems ⟡ products ⟡ design ⟡ technology</p>
 
 <p align="center"><sub>꒰ she/her ꒱ · GMT+8, Philippines · English / Filipino · Open to collaborations ♡</sub></p>
 
@@ -14,19 +14,23 @@
 
 ## ✦ whoami
 
-Hi, I'm **Lorelai**! ꒰ᐢ. .ᐢ꒱ I'm a **Business Systems Analyst at BEfied (formerly Edufied Pte Ltd)** and a **BS Information Technology graduate, Cum Laude**, from Saint Louis University.
+Hi, I'm **Lorelai**, but you can call me **Rory**! ꒰ᐢ. .ᐢ꒱
 
-I turn business requirements into clear specifications and working software. That means documenting workflows and business rules, planning how a system should behave, building and improving interfaces, investigating defects, and supporting releases.
+I'm a Business Systems Analyst at BEfied (formerly Edufied Pte Ltd) and a BS Information Technology graduate, Cum Laude, from Saint Louis University.
 
-I'm most interested in what happens behind the interface: how data moves between systems, how people recover from errors, and how products stay consistent as they grow.
+My work sits at the intersection of business analysis, system design, product development and software delivery. I translate business needs into functional requirements, map workflows, design and improve interfaces, investigate system issues, and support products throughout the software development lifecycle.
 
-> *I like figuring out how things work, finding ways to make them better, and making sure the people using them aren't forgotten along the way.*
+I'm particularly interested in what happens behind the interface: how systems communicate, how data flows, how business rules shape functionality, and how products remain usable and maintainable as they grow.
 
-**Now exploring:** system design, technical product design, product management, technical project management, AI implementation and automation. (｡•̀ᴗ-)✧
+Outside of work, I build independent software projects, explore emerging technologies, experiment with AI and automation, and create digital tools for everyday problems.
+
+I like understanding how things work, finding ways to make them better, and making technology a little more human.
+
+**Currently exploring:** System architecture, technical product management, product design, AI implementation and workflow automation.
 
 <p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
 
-## ✦ Experience
+## ⟡ experience.log
 
 ### Business Systems Analyst
 
@@ -51,7 +55,7 @@ I'm most interested in what happens behind the interface: how data moves between
 
 <p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
 
-## ✦ Skills
+## ⌘ my toolkit
 
 <img src="assets/artwork/icon-analysis_v1.0.0.png" width="20" align="absmiddle" alt="" /> **Business & systems analysis**<br />
 `Requirements Elicitation` `Requirements Analysis` `Process Mapping` `Gap Analysis` `AS‑IS / TO‑BE Workflows` `Business Rules` `User Stories` `Acceptance Criteria` `Traceability` `Root‑Cause Analysis` `Stakeholder Coordination`
@@ -82,7 +86,7 @@ I'm most interested in what happens behind the interface: how data moves between
 
 <p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
 
-## ✧ Projects
+## ✧ things i've built
 
 <table>
 <tr>
@@ -103,7 +107,7 @@ I'm most interested in what happens behind the interface: how data moves between
 
 <p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
 
-## ☾⋆ Education & coursework
+## ⊹ education & credentials
 
 ### Bachelor of Science in Information Technology
 
@@ -190,7 +194,7 @@ I'm most interested in what happens behind the interface: how data moves between
 
 <p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
 
-## ✦ Contact
+## ⌁ ping me
 
 <p align="center">If you'd like to collaborate, exchange ideas, or just say hello, feel free to reach out. ♡</p>
 
@@ -202,7 +206,7 @@ I'm most interested in what happens behind the interface: how data moves between
 
 <p align="center"><img src="assets/artwork/sigil-divider_v1.0.0.png" width="70%" alt="" /></p>
 
-## ☾ Beyond work
+## ꕤ life in between ฅ^•ﻌ•^ฅ
 
 I love cooking, thrifting, photography, reading, films and series, music, concerts, and documentaries. Outdoors, it's hiking, nature walks, swimming, cycling, sightseeing, cultural events, and traveling. I also enjoy exploring AI tools and productivity apps, and seeing how other people make their own corners of the internet.
 
@@ -222,7 +226,9 @@ I love cooking, thrifting, photography, reading, films and series, music, concer
   </picture>
 </p>
 
-<p align="center">thanks for stopping by. see you around the internet! ꒰ᐢ. .ᐢ꒱</p>
+<p align="center">˚₊‧꒰ა ♡ ໒꒱ ‧₊˚</p>
+
+<p align="center">until the next commit. ♡</p>
 
 <p align="center">
   <a href="https://lorelairaras.github.io/Portfolio/garden.html"><img src="assets/artwork/footer-flowers_v1.0.0.png" width="100%" alt="Pink orchids on black, linking to my garden" /></a>
