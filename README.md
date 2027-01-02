@@ -295,6 +295,16 @@ I like good conversations, creative ideas, organized notes, and making things ea
   <img src="assets/buttons/cat-approved_v1.0.0.png" width="132" alt="Cat approved" />
 </p>
 
+### ✧ Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lorelairaras/lorelairaras/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lorelairaras/lorelairaras/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/lorelairaras/lorelairaras/output/github-snake.svg" width="100%" alt="Animated snake eating the squares of my GitHub contribution graph" />
+  </picture>
+</p>
+
 ---
 
 ## ✦ Open to
